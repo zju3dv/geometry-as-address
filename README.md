@@ -113,15 +113,15 @@ We have verified inference on a single NVIDIA 96GB GPU with CUDA 12.4. Generatin
 <table>
   <tr>
     <td align="center" width="33%">
-      <video src="https://github.com/user-attachments/assets/087190df-f801-4832-b78f-d891125616ed" width="100%" controls autoplay loop muted></video>
+      <video src="https://github.com/user-attachments/assets/ae4f9707-9599-4eb9-ad07-3b54110a81c7" width="100%" controls autoplay loop muted></video>
       <br>
     </td>
     <td align="center" width="33%">
-      <video src="https://github.com/user-attachments/assets/15f4d909-f1f4-457a-9be8-b2467bd6629b" width="100%" controls autoplay loop muted></video>
+      <video src="https://github.com/user-attachments/assets/af818978-6533-4c1e-85a6-2d0f177766c6" width="100%" controls autoplay loop muted></video>
       <br>
     </td>
     <td align="center" width="33%">
-      <video src="https://github.com/user-attachments/assets/831a7e6f-6f74-44ef-9199-0fae145aa6c8" width="100%" controls autoplay loop muted></video>
+      <video src="https://github.com/user-attachments/assets/fa7e6acd-3dca-418c-b0ce-78225ed5706f" width="100%" controls autoplay loop muted></video>
       <br>
     </td>
   </tr>
